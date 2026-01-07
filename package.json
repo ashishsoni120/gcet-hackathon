@@ -1,0 +1,9 @@
+{
+  "name": "gcet-hackathon",
+  "private": true,
+  "scripts": {
+    "postinstall": "npm --prefix client install",
+    "dev": "npm --prefix client run dev",
+    "start": "npm --prefix client run start"
+  }
+}
